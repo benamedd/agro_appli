@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sci-Agro Field Apps | LeafDiag, EpiModel, Sprayer Calibrator & PhytoEco-Metrics</title>
+    <meta name="description" content="Field-ready applications for plant health: foliar disease severity, epidemic model fitting, sprayer calibration, and ecological diversity indices. Built by a senior plant pathologist.">
+
+    <!-- Mirrors sci-agro-digital-lab-en.netlify.app/applications/ for social/campaign traffic.
+         Canonical points to the main site so Google indexes the original, not this duplicate. -->
+    <link rel="canonical" href="https://benamedd.github.io/sci_Agro_Digital/applications/">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,450;0,9..144,600;1,9..144,400;1,9..144,500&family=Manrope:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+
+    <script type="application/ld+json" id="apps-schema">
+    { "@context": "https://schema.org", "@type": "ItemList", "name": "Sci-Agro Digital Lab Field Applications", "itemListElement": [] }
+    </script>
+</head>
+<body>
+
+    <header>
+        <div class="container nav-inner">
+            <span class="logo">
+                <svg class="logo-icon" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <circle cx="18" cy="18" r="17" stroke="currentColor" stroke-width="1.5"/>
+                    <path d="M18 6 C18 6, 10 14, 10 20 C10 24.4 13.6 28 18 28 C22.4 28 26 24.4 26 20 C26 14 18 6 18 6Z" fill="currentColor" opacity="0.15"/>
+                    <path d="M18 10 C18 10, 12 17, 12 21 C12 24.3 14.7 27 18 27 C21.3 27 24 24.3 24 21 C24 17 18 10 18 10Z" stroke="currentColor" stroke-width="1.2" fill="none"/>
+                    <line x1="18" y1="12" x2="18" y2="27" stroke="currentColor" stroke-width="1"/>
+                    <line x1="12" y1="21" x2="24" y2="21" stroke="currentColor" stroke-width="1"/>
+                </svg>
+                <span class="logo-text"><strong>Sci-Agro</strong> Digital Lab</span>
+            </span>
+            <a href="https://benamedd.github.io/sci_Agro_Digital/" class="lab-link">Visit the full lab →</a>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="hero-bg-grid"></div>
+        <div class="container">
+            <div class="hero-eyebrow">
+                <span class="dot"></span>
+                <span id="app-count-label">Field Applications</span>
+            </div>
+            <h1>Field Tools Built by a<br><em>Senior Plant Pathologist</em></h1>
+            <p class="hero-lead">
+                Field-ready applications for plant health diagnostics — from foliar disease severity to ecological diversity indices. Designed by a practitioner, for practitioners.
+            </p>
+            <div class="hero-cta">
+                <a href="#apps" class="btn-primary">See the apps</a>
+                <a href="https://benamedd.github.io/sci_Agro_Digital/contact/" class="btn-ghost">Request Access</a>
+            </div>
+        </div>
+    </section>
+
+    <section class="apps-section" id="apps">
+        <div class="container">
+            <div class="section-label"><span class="pill">Android & PWA</span></div>
+            <h2 class="section-title">Applications for the Field</h2>
+            <p class="section-sub">This page grows as new tools ship — every app below plugs into the same design system.</p>
+
+            <!-- Cards are rendered here by app-data.js. To add a new app later,
+                 just add one entry to the APPS array in app-data.js — no HTML editing needed. -->
+            <div class="apps-grid" id="apps-grid"></div>
+        </div>
+    </section>
+
+    <section class="trust-strip">
+        <div class="container">
+            <p>Designed and validated by a Senior Plant Pathologist · Sci-Agro Digital Lab</p>
+        </div>
+    </section>
+
+    <section class="cta-banner">
+        <div class="container">
+            
+            <a href="https://benamedd.github.io/sci_Agro_Digital/contact/" class="btn-primary">Request a Quote</a>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 Sci-Agro Digital Lab · <a href="https://benamedd.github.io/sci_Agro_Digital/">Explore the full lab</a></p>
+        </div>
+    </footer>
+
+    <script src="app-data.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
